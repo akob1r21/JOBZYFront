@@ -1,0 +1,389 @@
+{
+	"hello": {
+		"hello": "hello"
+	},
+	"card": {
+		"title": "User"
+	},
+	"signUp": {
+		"title": "Sign Up",
+
+		"userNamePlaceholder": "User Name...",
+		"userNameError": "User Name is required!",
+		"userNameMinLengthError": "At least 6 characters",
+
+		"firstNamePlaceholder": "First Name...",
+		"firstNameError": "First Name is required!",
+		"firstNameMinLengthError": "At least 2 characters",
+
+		"lastNamePlaceholder": "Last Name...",
+		"lastNameError": "Last Name is required!",
+		"lastNameMinLengthError": "At least 2 characters",
+
+		"phoneNumberPlaceholder": "Phone Number...",
+		"phoneNumberError": "Phone Number is required!",
+		"phoneNumberMinLengthError": "At least 6 digits",
+		"phoneNumberMaxLengthError": "no more than 9 digits",
+
+		"passwordPlaceholder": "Password...",
+		"passwordError": "Password is required!",
+		"passwordMinLengthError": "At least 9 characters",
+		"passwordMaxLengthError": "no more than 15 characters",
+		"signIn": "Do you have account is ",
+		"signInText": "Sign In",
+		"btn": "Sign Up"
+	},
+	"signIn": {
+		"title": "Sign In",
+
+		"userNamePlaceholder": "User Name...",
+		"userNameError": "User Name is required!",
+		"userNameMinLengthError": "At least 6 characters",
+
+		"passwordPlaceholder": "Password...",
+		"passwordError": "Password is required!",
+		"passwordMinLengthError": "At least 9 characters",
+		"passwordMaxLengthError": "no more than 15 characters",
+		"signUp": "Do you havn,t Account",
+		"signInText": "Sign Up",
+		"btn": "Sign In",
+		"error": "Incorrect login or password"
+	},
+
+	"navbar": {
+		"home": "Home",
+		"about": "About",
+		"services": "Services",
+		"contact": "Contact",
+		"professionals": "Professionals",
+		"btn": "Sign Up"
+	},
+	"footer": {
+		"description": "A platform for finding and choosing the best professionals in any field.",
+		"list1Title": "For clients",
+		"list1link1": "Find a specialist",
+		"list1link2": "How it works",
+		"list1link3": "Reviews",
+		"list2Title": "For professionals",
+		"list2link1": "Sign Up",
+		"list2link2": "Dashboard",
+		"list2link3": "Pricing",
+		"list3Title": "Support",
+		"list3link1": "Help",
+		"list3link2": "Contact",
+		"list3link3": "Privacy Policy",
+		"end": "All rights reserved."
+	},
+	"homePage": {
+		"heroSection": {
+			"title1": "Find the best",
+			"title2": "professionals",
+			"title3": "near you",
+			"description": "A platform that connects you with verified specialists in any field. From repairs to medical services — find the perfect professional in minutes.",
+			"placeholderInputSearch": "What service are you looking for?",
+			"btn": "Search",
+			"check1": "Over 10,000 specialists",
+			"check2": "Verified profiles"
+		},
+		"categories": {
+			"title": "Popular categories",
+			"description": "Choose the category you need and find the best specialists in your region"
+		},
+		"features": {
+			"title": "Why choose us",
+			"description": "We created a platform that ensures safety, quality, and convenience for all users",
+			"card1Title": "Verified specialists",
+			"card1description": "All professionals undergo verification and have confirmed certificates",
+			"card2Title": "Rating system",
+			"card2description": "Honest reviews and ratings from real clients help you make the right choice",
+			"card3Title": "Fast booking",
+			"card3description": "Book services at a convenient time in just a few clicks",
+			"card4Title": "Wide selection",
+			"card4description": "Thousands of professionals in various fields are ready to help you"
+		},
+		"services": {
+			"title": "Ready to find your specialist?",
+			"description": "Join thousands of satisfied clients who have already found ideal professionals through our platform",
+			"btn1": "Find a Specialist",
+			"btn2": "Become a Specialist",
+			"description2": "But before becoming a professional, please register"
+		}
+	},
+	"aboutPage": {
+		"title": "About Jobzy.tj",
+		"heroSection": {
+			"description": "Jobzy.tj is a next-generation online platform designed to simplify the search for professionals and make service delivery accessible, transparent, and reliable. We connect people with various needs to experts across a wide range of fields — from plumbers and electricians to doctors, tutors, designers, and more."
+		},
+		"featuresSection": {
+			"title": "Our Mission",
+			"description": "We aim to build an ecosystem where every professional can unlock their potential, and every user can easily find a trusted service provider. Our goal is to make the service market in Tajikistan more open, accessible, and secure."
+		},
+		"whyChooseSection": {
+			"title": "Why Choose Us",
+			"text1": "Verified professionals: Profiles with ratings, reviews, and certified data.",
+			"text2": "Intuitive search: Smart filters by category, region, rating, and price.",
+			"text3": "Convenient booking: Choose a date, time, and quickly contact the professional.",
+			"text4": "Safety and trust: Honest reviews, transparent profiles, and content moderation."
+		}
+	},
+	"contactPage": {
+		"title": "Contact Us",
+		"aboutTitle": "Become a Professional on",
+		"aboutDescription1": "Join our platform and start earning by offering your services to thousands of clients across the country.",
+		"aboutDescription2": "We help you find new clients, build your reputation, and manage orders — all in one place.",
+		"aboutDescription3": "Fill out the form and you will automatically receive professional status. It's free and only takes a couple of minutes!",
+		"aboutDescription4": "After submitting the form, log in again and you'll be redirected to your professional dashboard.",
+		"formTitle": "Sign Up as a Professional",
+		"inp1": "Hourly rate...",
+		"inp2": "Select your years of experience",
+		"inp3": "Address...",
+		"inp4": "Bio...",
+		"btn": "Submit",
+
+		"inp1Required": "Hourly rate is required",
+		"inp2Required": "Years of experience is required",
+		"inp3Required": "Address is required",
+		"inp4Required": "Bio is required!"
+	},
+	"filters": {
+		"title": "Filters",
+		"searchBy": "Search by",
+		"filterBy": "Filter by",
+		"selectCategory": "Select Category",
+		"experienceYears": "Years of experience",
+		"selectYears": "All years",
+		"selectFilters": "Select filters",
+		"reset": "Reset All filters"
+	},
+
+	"filtersPro": {
+		"title": "Filters",
+		"searchBy": "Search by",
+		"namePlaceholder": "Name...",
+		"availability": "Filter by availability",
+		"available": "Available",
+		"notAvailable": "Not Available",
+		"isAvailable": "Is available",
+		"yes": "Yes",
+		"no": "No",
+		"experience": "Filter by experience",
+		"allYears": "All years",
+		"years": "years",
+		"otherFilters": "Other filters",
+		"selectFilters": "Select filters",
+		"select": "Select"
+	},
+
+	"professionalCard": {
+		"available": "Available",
+		"notAvailable": "Not Available",
+		"hourlyRate": "Hourly Rate",
+		"yearsExperience": "Years Experience",
+		"years": "years",
+		"detail": "Detail"
+	},
+
+	"ServiceCard": {
+		"available": "Available",
+		"unavailable": "Unavailable",
+		"duration": "Duration",
+		"professional": "Professional",
+		"pricing": "Pricing",
+		"fixed": "Fixed Price:",
+		"range": "Price Range:",
+		"currency": "Somoni",
+		"bookNow": "Book Now",
+		"toastDelete": "Successfully deleted service!"
+	},
+
+	"ServiceDetail": {
+		"imageAlt": "Image",
+		"descriptionTitle": "Service Description",
+		"noDescription": "No description",
+		"additionalInfo": "Additional Information",
+		"hoursToComplete": "hours to complete",
+		"fixedPrice": "Fixed Price",
+		"professionalId": "Professional ID",
+		"userAvatar": "User Avatar",
+		"noCategory": "No Category",
+		"noTitle": "No Title",
+		"available": "Available",
+		"unavailable": "Unavailable",
+		"priceTitle": "Service Price",
+		"fixed": "Fixed Price",
+		"range": "Price Range",
+		"currency": "Somoni",
+		"details": "Service Details",
+		"duration": "Duration",
+		"hours": "Hours",
+		"created": "Created Date",
+		"contact": "Contact Professional",
+		"btn": "order a service"
+	},
+
+	"UserSidebar": {
+		"profile": "Profile",
+		"bookings": "Bookings",
+		"notifications": "Notifications",
+		"panelTitle": "User Panel",
+		"project": "Jobzy tj",
+		"payments": "Payments"
+	},
+
+	"ProfilePage": {
+		"title": "My Profile",
+		"edit": "Edit",
+		"editProfile": "Edit Profile",
+		"status": "Active",
+		"loadError": "Failed to load profile",
+		"tryAgain": "Try Again",
+		"profileImage": "Profile Image",
+		"contactInfo": "Contact Information",
+		"username": "Username",
+		"phone": "Phone",
+		"activity": "Activity",
+		"registered": "Registered Date"
+	},
+
+	"BookingsList": {
+		"title": "My Bookings",
+		"loading": "Loading...",
+		"noBookings": "No bookings yet",
+		"pending": "Pending Confirmation",
+		"confirmed": "Confirmed",
+		"cancelled": "Cancelled",
+		"clientId": "Client ID",
+		"notes": "Notes",
+		"cancellationReason": "Cancellation Reason"
+	},
+
+	"Notifications": {
+		"title": "Notifications",
+		"read": "Read",
+		"new": "New",
+		"noNotifications": "No new notifications"
+	},
+
+	"AdminSidebar": {
+		"panel": "Admin Panel",
+		"dashboard": "Dashboard",
+		"categories": "Categories",
+		"orders": "Orders",
+		"others": "Others",
+		"inventory": "Inventory",
+		"settings": "Settings"
+	},
+
+	"ProfessionalSidebar": {
+		"panelTitle": "Professional Panel",
+		"dashboard": "Dashboard",
+		"profile": "Profile",
+		"messages": "Messages",
+		"bookings": "Bookings",
+		"services": "Services",
+		"notifications": "Notifications",
+		"slots": "Slots",
+		"payments": "Payments"
+	},
+
+	"AdminDashboard": {
+		"loading": "Loading...",
+		"bookings": {
+			"title": "Bookings",
+			"total": "Total",
+			"completed": "Completed",
+			"cancelled": "Cancelled",
+			"pending": "Pending"
+		},
+		"payments": {
+			"title": "Payments",
+			"totalRevenue": "Total Revenue",
+			"averagePayment": "Average Payment"
+		},
+		"professionals": {
+			"title": "Professionals",
+			"total": "Total",
+			"active": "Active"
+		},
+		"reviews": {
+			"title": "Reviews",
+			"total": "Total Reviews",
+			"averageRating": "Average Rating"
+		},
+		"services": {
+			"title": "Services",
+			"total": "Total Services"
+		},
+		"users": {
+			"title": "Users",
+			"total": "Total",
+			"professionals": "Professionals",
+			"regular": "Regular",
+			"newThisMonth": "New This Month"
+		},
+		"trends": {
+			"title": "Booking Trends"
+		},
+		"system": {
+			"title": "System Health",
+			"pendingBookings": "Pending Bookings",
+			"unconfirmedPayments": "Unconfirmed Payments"
+		}
+	},
+
+	"PaymentsList": {
+		"loading": "Loading payments...",
+		"notFound": "No payments found.",
+		"transaction": "Transaction",
+		"amount": "Amount",
+		"status": "Status",
+		"created": "Created At",
+		"processed": "Processed At"
+	},
+
+	"PaymentsPage": {
+		"title": "Payment",
+		"amount": "Amount",
+		"method": "Payment Method",
+		"createdAt": "Created At",
+		"processedAt": "Processed At",
+		"bookingId": "Booking ID",
+		"transactionId": "Transaction ID",
+		"confirmBtn": "Confirm Payment",
+		"toast": {
+			"success": "Payment successfully confirmed"
+		},
+		"status": {
+			"pending": "Pending",
+			"completed": "Completed",
+			"failed": "Failed"
+		}
+	},
+
+	"DashboardProfessional": {
+		"profile": "Profile",
+		"name": "Name",
+		"email": "Email",
+		"specialization": "Specialization",
+		"notSpecified": "—",
+		"payments": "Payments",
+		"bookings": "Bookings",
+		"services": "Services",
+		"slots": "Slots",
+		"notifications": "Notifications"
+	},
+	"professionalDetail": {
+		"address": "Address",
+		"phone": "Phone",
+		"rating": "Rating",
+		"completed": "Completed jobs",
+		"experience": "Experience",
+		"price": "Hourly rate",
+		"available": "Available",
+		"unavailable": "Unavailable",
+		"availability": "Availability",
+		"loading": "Loading...",
+		"error": "Failed to load",
+		"years" :"years"
+	}
+}

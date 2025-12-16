@@ -1,0 +1,14 @@
+services:
+  jobzy:
+    image: tajievolimjon/jobzy
+    container_name: jobzy
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3004:3000"
+    environment:
+      - NODE_ENV=production
+    volumes:
+      - /app/node_modules
+#p/
